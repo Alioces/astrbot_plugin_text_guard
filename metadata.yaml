@@ -1,0 +1,10 @@
+name: astrbot_plugin_text_guard
+display_name: 纯文本守卫
+short_desc: 把模型回复里的 Markdown 标记清掉，只留纯文本对话
+desc: 拦截模型输出，删除加粗、斜体、标题、代码围栏、列表符、表格和链接语法，保留文字内容。让人格里的纯文本协议真正落地。
+version: 1.0.0
+author: DSH
+astrbot_version: ">=4.17.0"
+support_platforms:
+  - aiocqhttp
+  - webchat
